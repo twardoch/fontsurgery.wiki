@@ -1,3 +1,7 @@
+* https://github.com/Codepoints/unicodeinfo
+* https://github.com/bambooforest/unicode/blob/master/moreunicodedata.py
+
+
 ### unicodescript
 
 * module to look up Unicode scripts
